@@ -11,7 +11,7 @@ Uma configuração de **Neovim** pequena, dark e "soviética" — construída co
 | Manager | **lazy.nvim** | lazy-load de todos os plugins |
 | Tema | **solarized-osaka** (*transparent*) | cores + `on_highlights` customizado |
 | Font (código) | **Maple Mono NF** | fonte do terminal (Nerd Font p/ ícones) |
-| Font (itálico) | **Victor Mono** Medium Italic | keywords/tipos/parametros em itálico |
+| Font (itálico) | **Victor Mono** Medium Italic | keywords/tipos/parâmetros em itálico |
 | Completion | **blink.cmp** | autocomplete inteligente |
 | Busca | **Telescope** | find_files, live_grep, git |
 | LSP / Go | **nvim-lspconfig** + **go.nvim** | gopls, DAP integrado |
@@ -31,10 +31,12 @@ lua/
 
 Snippets custom em `lua/snippets/` (Go + Lua), editados com **scissors**.
 
-## Páginas
+## Índice
 
-- **Stack e plugins** → [Stack.md](Stack.md)
-- **Keymaps** → [Stack.md](Stack.md#keymaps) (na mesma página)
+- [Stack.md → Plugins, options e keymaps (tudo)](Stack.md)
+  - [Plugins por categoria](Stack.md#plugins-por-categoria)
+  - [Keymaps](Stack.md#keymaps)
+- *README do repo*: [js-bruno/redvim](https://github.com/js-bruno/redvim)
 
 ---
 *atualizado em out/2026*
